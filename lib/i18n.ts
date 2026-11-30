@@ -198,61 +198,6 @@ export const copy = {
       ctaLabel: "Open Invoxa",
       href: "https://invoxa.vancoilliestudio.be/",
     },
-    itHulpHero: {
-      eyebrow: "Mijn IT Hulp",
-      title: "IT-hulp aanvragen was nog nooit zo eenvoudig",
-      description:
-        "De klantenapp van Vancoillie IT Hulp waarmee je eenvoudig hulp aanvraagt, tickets opvolgt en rechtstreeks communiceert. Beschikbaar op iPhone, iPad en Mac.",
-      primaryCta: "Download nu",
-      secondaryCta: "Open webversie",
-      platformLabel: "Beschikbaar op",
-      platforms: ["iPhone", "iPad", "Mac", "Web"],
-    },
-    itHulpFeatures: {
-      heading: "Wat Mijn IT Hulp sterk maakt",
-      items: [
-        {
-          title: "Hulpvragen indienen",
-          description:
-            "Dien eenvoudig een nieuw ticket in voor computers, smartphones, tablets, wifi, printers, software of e-mail zonder technische kennis.",
-        },
-        {
-          title: "Tickets opvolgen",
-          description:
-            "Bekijk de status van lopende en afgehandelde hulpvragen in één overzicht, altijd beschikbaar via de app.",
-        },
-        {
-          title: "Berichten & screenshots",
-          description:
-            "Stuur rechtstreeks berichten en voeg probleemfoto's of screenshots toe aan je ticket voor snellere diagnose.",
-        },
-        {
-          title: "Afspraken beheren",
-          description:
-            "Ontvang afspraakvoorstellen, bevestig of weiger ze en houd je agenda voor IT-hulp overzichtelijk bij.",
-        },
-        {
-          title: "Toestelbeheer",
-          description:
-            "Registreer je apparaten in de app zodat Vancoillie IT Hulp altijd de juiste context heeft bij een nieuwe hulpvraag.",
-        },
-        {
-          title: "Eenvoudige registratie",
-          description:
-            "Maak een account aan in een paar stappen en herstel je sessie moeiteloos zonder ingewikkelde wachtwoordflows.",
-        },
-        {
-          title: "Persoonlijk contact",
-          description:
-            "Communiceer rechtstreeks met Vancoillie IT Hulp via de app, zonder omwegen via telefoon of e-mail.",
-        },
-        {
-          title: "Altijd beschikbaar",
-          description:
-            "De app werkt op iPhone, iPad en Mac. Is ook beschikbaar als webversie zodat je hulp kunt aanvragen en opvolgen waar en wanneer het uitkomt.",
-        },
-      ],
-    },
     websitesPage: {
       eyebrow: "Websites",
       title: "Websites die gewoon werken.",
@@ -530,16 +475,6 @@ export const copy = {
           ctaType: "software",
         },
         {
-          id: "mijn-it-hulp-1",
-          title: "Mijn IT Hulp",
-          description:
-            "De klantenapp van Vancoillie IT Hulp waarmee particulieren eenvoudig hulp aanvragen, tickets opvolgen en berichten of screenshots delen.",
-          href: "https://apps.apple.com/us/app/mijn-it-hulp/id6761382330",
-          image: "/afbeeldingen/mijnithulp-iphone/ithulp1.png",
-          ctaLabel: "Download nu",
-          ctaType: "ios",
-        },
-        {
           id: "brainox-1",
           title: "Brainox",
           description:
@@ -664,9 +599,9 @@ export const copy = {
     },
     appsPage: {
       eyebrow: "Apps",
-      title: "Onze apps, met Mijn IT Hulp als centraal product",
+      title: "Onze apps",
       description:
-        "Mijn IT Hulp staat hier bewust eerst als het belangrijkste product van Vancoillie IT Hulp. Daarnaast tonen we ook de andere apps, elk met een visuele preview en compacte uitleg zodat bezoekers snel begrijpen wat elk product doet.",
+        "Eigen apps en apps in opdracht, elk met echte schermen en een korte uitleg zodat je snel ziet wat ze doen.",
       parallax: {
         title: "Een blik op de apps",
         description:
@@ -691,50 +626,49 @@ export const copy = {
       },
       apps: [
         {
-          slug: "mijn-it-hulp",
-          name: "Mijn IT Hulp",
-          tagline:
-            "De laagdrempelige klantenapp voor IT-hulp, opvolging en rechtstreeks contact.",
+          slug: "katz-belrai",
+          name: "Katz BelRAI Zorgschaal",
+          tagline: "Van Katz naar BelRAI, aan het bed.",
           description:
-            "Mijn IT Hulp is de klantenapp van Vancoillie IT Hulp waarmee particulieren eenvoudig hulp kunnen aanvragen, opvolgen en bespreken. Van computers en smartphones tot wifi, printers, software en e-mail: de app bundelt hulpvragen, berichten, screenshots, afspraken en toestelinfo in één rustige digitale toegangspoort.",
-          heroImage: "/afbeeldingen/mijnithulp-iphone/ithulp1.png",
+            "Katz BelRAI Zorgschaal vertaalt een Katz-beoordeling naar de tien ADL-zorgtaken van BelRAI, met de zorgcategorie, een PDF-verslag en opvolging per bewoner. Gemaakt voor zorgverleners en zorgbedrijven. Geen account, geen server: alles blijft versleuteld op het toestel, achter Face ID.",
+          heroImage: "/afbeeldingen/katz-belrai/01-start.png",
+          // Leeg = "Binnenkort". Vul de links in zodra de app live staat.
+          // Google Play: "https://play.google.com/store/apps/details?id=be.vancoilliestudio.katzbelrai"
+          appStoreUrl: "",
+          playStoreUrl: "",
+          primaryLabel: "Vraag demo aan",
+          availabilityLabel: "Binnenkort op iPhone, iPad & Android",
           screenshots: [
-            "/afbeeldingen/mijnithulp-iphone/ithulp1.png",
-            "/afbeeldingen/mijnithulp-iphone/ithulp2.png",
-            "/afbeeldingen/mijnithulp-iphone/ithulp3.png",
-            "/afbeeldingen/mijnithulp-iphone/ithulp4.png",
-            "/afbeeldingen/mijnithulp-iphone/ithulp5.png",
-            "/afbeeldingen/mijnithulp-iphone/ithulp6.png",
-            "/afbeeldingen/mijnithulp-iphone/ithulp7.png",
-            "/afbeeldingen/mijnithulp-iphone/ithulp8.png",
-            "/afbeeldingen/mijnithulp-iphone/ithulp9.png",
-            "/afbeeldingen/mijnithulp-iphone/ithulp10.png",
+            "/afbeeldingen/katz-belrai/01-start.png",
+            "/afbeeldingen/katz-belrai/02-katz-wassen.png",
+            "/afbeeldingen/katz-belrai/03-katz-psychisch.png",
+            "/afbeeldingen/katz-belrai/04-belrai.png",
+            "/afbeeldingen/katz-belrai/05-overzicht.png",
+            "/afbeeldingen/katz-belrai/06-beslissingsboom.png",
+            "/afbeeldingen/katz-belrai/07-beslissingsboom-score.png",
+            "/afbeeldingen/katz-belrai/08-beslissingsboom-overzicht.png",
           ],
-          appStoreUrl: "https://apps.apple.com/us/app/mijn-it-hulp/id6761382330",
-          primaryLabel: "Download nu",
-          webUrl: "https://vancoillieithulp.be/mijnithulp/index.html",
-          availabilityLabel: "Beschikbaar op iPhone, iPad, Mac & Android",
           spec: {
-            integrationTitle: "Digitale IT-toegangspoort",
+            integrationTitle: "Van Katz naar BelRAI",
             integrationDescription:
-              "Brengt registratie, hulpaanvragen, ticketopvolging, berichten, screenshots en afspraakreacties samen in één duidelijke klantomgeving voor Vancoillie IT Hulp.",
-            trackersTitle: "Hulpvragen en opvolging",
+              "Vul de zes Katz-criteria in en de app toont per BelRAI ADL-item alleen de scores die daarbij passen. Is er maar één mogelijkheid, dan staat die al ingevuld.",
+            trackersTitle: "Zorgcategorie en beslissingsboom",
             trackersDescription:
-              "Laat klanten nieuwe tickets indienen, bestaande aanvragen bekijken, berichten uitwisselen en probleemfoto's of screenshots meesturen zonder technische drempel.",
-            statisticValue: "Support",
-            focusTitle: "Eenvoud voor particulieren",
-            focusDescription: "IT-hulp vragen zonder ingewikkelde stappen",
-            focusBadge: "Kernproduct",
-            focusValue: "Alles in één app",
-            focusLeft: "Tickets",
-            focusRight: "Afspraken",
-            productivityTitle: "Sneller geholpen worden",
+              "De Katz-categorie (O tot D, volgens Bijlage 41) rekent live mee. De beslissingsboom leidt stap voor stap naar de LTCF ADL-score, op basis van de observaties van de voorbije dagen.",
+            statisticValue: "ADL",
+            focusTitle: "Gegevens blijven in het huis",
+            focusDescription: "Geen account, geen server, geen tracking",
+            focusBadge: "Zorg",
+            focusValue: "Face ID",
+            focusLeft: "Versleuteld",
+            focusRight: "Op het toestel",
+            productivityTitle: "Van beoordeling naar opvolging",
             productivityDescription:
-              "Maakt het eenvoudiger om hulp te vragen voor computers, smartphones, tablets, wifi, printers, software of e-mail en geeft klanten tegelijk een helder overzicht van lopende ondersteuning.",
+              "Elke beoordeling wordt een PDF-verslag om te delen of af te drukken. Per bewoner zie je de evolutie van de categorie en wie aan een herbeoordeling toe is.",
             shortcutsTitle: "Wat de app doet",
             shortcutsDescription:
-              "Ondersteunt accountbeheer, sessieherstel, ticketcreatie, toestelbeheer, afbeeldingbijlagen, afspraakvoorstellen en rechtstreeks contact met Vancoillie IT Hulp.",
-            shortcutsKeys: ["Help", "Tickets"],
+              "Katz-schaal, BelRAI ADL, zorgcategorie, beslissingsboom, PDF-verslag en historiek per bewoner, in het Nederlands en het Frans.",
+            shortcutsKeys: ["Katz", "BelRAI"],
           },
         },
         {
@@ -1272,61 +1206,6 @@ export const copy = {
       ctaLabel: "Open Invoxa",
       href: "https://invoxa.vancoilliestudio.be/",
     },
-    itHulpHero: {
-      eyebrow: "Mijn IT Hulp",
-      title: "IT support has never been this easy",
-      description:
-        "The customer app of Vancoillie IT Hulp — request support, track tickets, and communicate directly. Available on iPhone, iPad, and Mac.",
-      primaryCta: "Download now",
-      secondaryCta: "Open web version",
-      platformLabel: "Available on",
-      platforms: ["iPhone", "iPad", "Mac", "Web"],
-    },
-    itHulpFeatures: {
-      heading: "What makes Mijn IT Hulp strong",
-      items: [
-        {
-          title: "Submit support requests",
-          description:
-            "Easily file a new ticket for computers, smartphones, tablets, wifi, printers, software, or email without any technical knowledge required.",
-        },
-        {
-          title: "Track your tickets",
-          description:
-            "View the status of open and resolved support requests in one clear overview, always accessible through the app.",
-        },
-        {
-          title: "Messages & screenshots",
-          description:
-            "Send messages directly and attach problem photos or screenshots to your ticket for faster diagnosis.",
-        },
-        {
-          title: "Manage appointments",
-          description:
-            "Receive appointment proposals, confirm or decline them, and keep your IT support calendar neatly organised.",
-        },
-        {
-          title: "Device management",
-          description:
-            "Register your devices in the app so Vancoillie IT Hulp always has the right context when a new request comes in.",
-        },
-        {
-          title: "Simple registration",
-          description:
-            "Create an account in a few steps and restore your session effortlessly without complicated password flows.",
-        },
-        {
-          title: "Direct contact",
-          description:
-            "Communicate directly with Vancoillie IT Hulp through the app, without detours via phone or email.",
-        },
-        {
-          title: "Always available",
-          description:
-            "The app works on iPhone, iPad, and Mac. Also available as a web version so you can request and follow up on support wherever and whenever it suits you.",
-        },
-      ],
-    },
     websitesPage: {
       eyebrow: "Websites",
       title: "Websites that simply work.",
@@ -1604,16 +1483,6 @@ export const copy = {
           ctaType: "software",
         },
         {
-          id: "mijn-it-hulp-1",
-          title: "Mijn IT Hulp",
-          description:
-            "The customer app from Vancoillie IT Hulp, built to help private clients request support, track tickets, and share messages or screenshots.",
-          href: "https://apps.apple.com/us/app/mijn-it-hulp/id6761382330",
-          image: "/afbeeldingen/mijnithulp-iphone/ithulp1.png",
-          ctaLabel: "Download now",
-          ctaType: "ios",
-        },
-        {
           id: "brainox-1",
           title: "Brainox",
           description:
@@ -1738,9 +1607,9 @@ export const copy = {
     },
     appsPage: {
       eyebrow: "Apps",
-      title: "Our apps, with Mijn IT Hulp as the central product",
+      title: "Our apps",
       description:
-        "Mijn IT Hulp is intentionally shown first as the main product of Vancoillie IT Hulp. The rest of the page still highlights the broader app portfolio with visual previews and compact product explanations.",
+        "Our own apps and commissioned apps, each with real screens and a short explanation so you quickly see what they do.",
       parallax: {
         title: "A look at the apps",
         description:
@@ -1765,50 +1634,47 @@ export const copy = {
       },
       apps: [
         {
-          slug: "mijn-it-hulp",
-          name: "Mijn IT Hulp",
-          tagline:
-            "The approachable customer app for IT support, follow-up, and direct communication.",
+          slug: "katz-belrai",
+          name: "Katz BelRAI Zorgschaal",
+          tagline: "From Katz to BelRAI, at the bedside.",
           description:
-            "Mijn IT Hulp is the customer app of Vancoillie IT Hulp, built to help private clients request support, follow progress, and discuss issues with ease. From computers and smartphones to wifi, printers, software, and email, the app brings tickets, messages, screenshots, appointments, and device details together in one calm support flow.",
-          heroImage: "/afbeeldingen/mijnithulp-iphone/ithulp1.png",
+            "Katz BelRAI Zorgschaal translates a Katz assessment into BelRAI's ten ADL care tasks, with the care category, a PDF report and follow-up per resident. Made for carers and care organisations. No account, no server: everything stays encrypted on the device, behind Face ID.",
+          heroImage: "/afbeeldingen/katz-belrai/01-start.png",
+          appStoreUrl: "",
+          playStoreUrl: "",
+          primaryLabel: "Request a demo",
+          availabilityLabel: "Coming soon to iPhone, iPad & Android",
           screenshots: [
-            "/afbeeldingen/mijnithulp-iphone/ithulp1.png",
-            "/afbeeldingen/mijnithulp-iphone/ithulp2.png",
-            "/afbeeldingen/mijnithulp-iphone/ithulp3.png",
-            "/afbeeldingen/mijnithulp-iphone/ithulp4.png",
-            "/afbeeldingen/mijnithulp-iphone/ithulp5.png",
-            "/afbeeldingen/mijnithulp-iphone/ithulp6.png",
-            "/afbeeldingen/mijnithulp-iphone/ithulp7.png",
-            "/afbeeldingen/mijnithulp-iphone/ithulp8.png",
-            "/afbeeldingen/mijnithulp-iphone/ithulp9.png",
-            "/afbeeldingen/mijnithulp-iphone/ithulp10.png",
+            "/afbeeldingen/katz-belrai/01-start.png",
+            "/afbeeldingen/katz-belrai/02-katz-wassen.png",
+            "/afbeeldingen/katz-belrai/03-katz-psychisch.png",
+            "/afbeeldingen/katz-belrai/04-belrai.png",
+            "/afbeeldingen/katz-belrai/05-overzicht.png",
+            "/afbeeldingen/katz-belrai/06-beslissingsboom.png",
+            "/afbeeldingen/katz-belrai/07-beslissingsboom-score.png",
+            "/afbeeldingen/katz-belrai/08-beslissingsboom-overzicht.png",
           ],
-          appStoreUrl: "https://apps.apple.com/us/app/mijn-it-hulp/id6761382330",
-          primaryLabel: "Download now",
-          webUrl: "https://vancoillieithulp.be/mijnithulp/index.html",
-          availabilityLabel: "Available on iPhone, iPad, and Mac",
           spec: {
-            integrationTitle: "Digital IT entry point",
+            integrationTitle: "From Katz to BelRAI",
             integrationDescription:
-              "Combines registration, support requests, ticket tracking, messaging, screenshots, and appointment responses in one clear support environment for Vancoillie IT Hulp clients.",
-            trackersTitle: "Support requests and follow-up",
+              "Fill in the six Katz criteria and the app only shows the BelRAI ADL scores that match. If just one is possible, it's already filled in.",
+            trackersTitle: "Care category and decision tree",
             trackersDescription:
-              "Lets clients submit new tickets, review earlier requests, exchange messages, and attach screenshots or problem photos without technical friction.",
-            statisticValue: "Support",
-            focusTitle: "Simplicity for private clients",
-            focusDescription: "Ask for IT help without complicated steps",
-            focusBadge: "Core product",
-            focusValue: "Everything in one app",
-            focusLeft: "Tickets",
-            focusRight: "Appointments",
-            productivityTitle: "Get help faster",
+              "The Katz category (O to D, per Annex 41) updates live. The decision tree leads step by step to the LTCF ADL score, based on the observations of the past days.",
+            statisticValue: "ADL",
+            focusTitle: "Data stays in the building",
+            focusDescription: "No account, no server, no tracking",
+            focusBadge: "Care",
+            focusValue: "Face ID",
+            focusLeft: "Encrypted",
+            focusRight: "On device",
+            productivityTitle: "From assessment to follow-up",
             productivityDescription:
-              "Makes it easier to request support for computers, smartphones, tablets, wifi, printers, software, or email while giving clients a clear view of ongoing assistance.",
+              "Every assessment becomes a PDF report to share or print. Per resident you see how the category evolves and who is due for a reassessment.",
             shortcutsTitle: "What the app does",
             shortcutsDescription:
-              "Supports account access, session restore, ticket creation, device management, image attachments, appointment proposals, and direct communication with Vancoillie IT Hulp.",
-            shortcutsKeys: ["Help", "Tickets"],
+              "Katz scale, BelRAI ADL, care category, decision tree, PDF report and history per resident, in Dutch and French.",
+            shortcutsKeys: ["Katz", "BelRAI"],
           },
         },
         {

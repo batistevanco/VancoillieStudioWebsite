@@ -20,6 +20,7 @@ const PAGE_LABELS: Record<string, string> = {
   "/contact": "Contact",
   "/privacybeleid": "Privacybeleid",
   "/algemene-voorwaarden": "Voorwaarden",
+  "/katz-belrai": "Katz BelRAI",
 };
 
 const ICONS: Record<IslandIcon, typeof Check> = {

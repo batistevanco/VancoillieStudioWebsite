@@ -17,10 +17,10 @@ const routes = [
   "/inmandje",
   "/stockbuddy",
   "/taakflow",
-  "/mijn-it-hulp",
   "/news",
   "/abbo",
   "/brainox",
+  "/katz-belrai",
   "/vancoillie-it-hulp",
   "/en",
   "/en/websites",
@@ -35,10 +35,10 @@ const routes = [
   "/en/inmandje",
   "/en/stockbuddy",
   "/en/taakflow",
-  "/en/mijn-it-hulp",
   "/en/news",
   "/en/abbo",
   "/en/brainox",
+  "/en/katz-belrai",
   "/en/vancoillie-it-hulp",
 ];
 

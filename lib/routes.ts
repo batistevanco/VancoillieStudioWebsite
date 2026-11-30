@@ -9,7 +9,7 @@ export type RouteKey =
   | "contact"
   | "thankYou"
   | "brainox"
-  | "mijn-it-hulp"
+  | "katz-belrai"
   | "news"
   | "abbo"
   | "inmandje"
@@ -29,7 +29,7 @@ const routeMap: Record<Locale, Record<RouteKey, string>> = {
     contact: "/contact",
     thankYou: "/bedankt",
     brainox: "/brainox",
-    "mijn-it-hulp": "/mijn-it-hulp",
+    "katz-belrai": "/katz-belrai",
     news: "/news",
     abbo: "/abbo",
     inmandje: "/inmandje",
@@ -48,7 +48,7 @@ const routeMap: Record<Locale, Record<RouteKey, string>> = {
     contact: "/en/contact",
     thankYou: "/en/thank-you",
     brainox: "/en/brainox",
-    "mijn-it-hulp": "/en/mijn-it-hulp",
+    "katz-belrai": "/en/katz-belrai",
     news: "/en/news",
     abbo: "/en/abbo",
     inmandje: "/en/inmandje",
@@ -96,8 +96,8 @@ export function getRouteKeyFromPathname(pathname: string | null | undefined): Ro
       return "thankYou";
     case "/brainox":
       return "brainox";
-    case "/mijn-it-hulp":
-      return "mijn-it-hulp";
+    case "/katz-belrai":
+      return "katz-belrai";
     case "/news":
       return "news";
     case "/abbo":

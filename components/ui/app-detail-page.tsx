@@ -9,7 +9,6 @@ import {
   Sparkles,
   Target,
 } from "lucide-react";
-import { FaApple } from "react-icons/fa";
 import { Globe } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -27,6 +26,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Switch } from "@/components/ui/switch";
+import { StoreButtons } from "@/components/ui/store-buttons";
 
 const uiCopy = {
   nl: {
@@ -90,7 +90,11 @@ export function AppDetailPage({
 
   if (!app) return null;
 
-  const appStoreUrl = (app as { appStoreUrl?: string }).appStoreUrl ?? null;
+  // `undefined` = not in that store; "" = coming soon (badge shown, not clickable).
+  const appStoreLink = (app as { appStoreUrl?: string }).appStoreUrl;
+  const playStoreLink = (app as { playStoreUrl?: string }).playStoreUrl;
+  const hasStores = appStoreLink !== undefined || playStoreLink !== undefined;
+  const appStoreUrl = appStoreLink || null;
   const webUrl = (app as { webUrl?: string }).webUrl ?? null;
   const availabilityLabel =
     (app as { availabilityLabel?: string }).availabilityLabel ??
@@ -273,17 +277,8 @@ export function AppDetailPage({
                 </motion.div>
 
                 <motion.div variants={itemVariants} className="flex flex-wrap gap-4">
-                  {appStoreUrl ? (
-                    <Button
-                      asChild
-                      size="lg"
-                      className="h-16 min-w-[260px] rounded-full bg-neutral-950 px-6 text-lg text-white shadow-lg shadow-neutral-950/15 hover:bg-neutral-900 hover:scale-[1.02] active:scale-[0.98] transition-all"
-                    >
-                      <a href={appStoreUrl} target="_blank" rel="noreferrer">
-                        <FaApple className="mr-3 h-5 w-5" />
-                        {t.appStore}
-                      </a>
-                    </Button>
+                  {hasStores ? (
+                    <StoreButtons locale={locale} appStoreUrl={appStoreLink} playStoreUrl={playStoreLink} />
                   ) : null}
                   {webUrl ? (
                     <Button
@@ -406,7 +401,7 @@ export function AppDetailPage({
         </section>
 
         {/* CTA */}
-        {appStoreUrl ? (
+        {hasStores ? (
           <section className="w-full bg-[linear-gradient(180deg,rgba(237,247,255,0.6),rgba(255,255,255,1))] py-16 md:py-20">
             <div className="mx-auto max-w-[1440px] px-3 text-center md:px-4">
               {mascotte ? (
@@ -426,18 +421,7 @@ export function AppDetailPage({
               <p className="mx-auto mt-3 max-w-md text-base leading-7 text-muted-foreground">
                 {app.tagline}
               </p>
-              <div className="mt-8 flex justify-center">
-                <Button
-                  asChild
-                  size="lg"
-                  className="h-16 min-w-[260px] rounded-2xl bg-black px-6 text-lg text-white shadow-lg shadow-black/15 transition hover:bg-black/90"
-                >
-                  <a href={appStoreUrl} target="_blank" rel="noreferrer">
-                    <FaApple className="mr-3 h-5 w-5" />
-                    {t.ctaDownload}
-                  </a>
-                </Button>
-              </div>
+              <StoreButtons locale={locale} appStoreUrl={appStoreLink} playStoreUrl={playStoreLink} className="mt-8 justify-center" />
             </div>
           </section>
         ) : null}

@@ -60,8 +60,9 @@ export function AppsShowcase({ locale = "nl" }: { locale?: Locale }) {
             const isFeatured = index === 0;
             const reverse = index % 2 === 1;
             
+            // An empty store link means "coming soon": fall back to the contact page until it's live.
             const primaryHref =
-              app.primaryHref ?? app.appStoreUrl ?? getLocalizedPath(locale, "contact");
+              app.primaryHref || app.appStoreUrl || getLocalizedPath(locale, "contact");
             const primaryLabel =
               app.primaryLabel ??
               (app.appStoreUrl ? content.buttons.appStore : content.buttons.contact);

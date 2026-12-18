@@ -41,6 +41,14 @@ jobs:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
+          # Hostinger only accepts encrypted FTP from 6 January 2027:
+          # use explicit FTP over TLS (FTPS) on port 21.
+          protocol: ftps
+          # The server's certificate is issued for *.hstgr.io, not for the IP
+          # or vancoli.be address in FTP_SERVER, so a strict name check fails.
+          # The connection stays encrypted. Set FTP_SERVER to the server's
+          # *.hstgr.io hostname and remove this line to check the name too.
+          security: loose
           local-dir: ./deploy/
           # This FTP account is rooted at public_html/software.
           server-dir: ./

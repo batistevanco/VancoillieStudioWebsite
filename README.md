@@ -18,4 +18,6 @@ The subdomain shares its document root with the VANCOLI site's `/software/` page
 
 4. Run **Deploy software.vancoli.be** from the Actions tab or push to `main`. Check the workflow result and open `https://software.vancoli.be/`.
 
+The workflow connects with explicit FTP over TLS (FTPS), because Hostinger refuses unencrypted FTP from 6 January 2027. If a deploy fails with `550 SSL/TLS required on the control channel`, encryption is off in the workflow.
+
 Keep the FTP password only in GitHub Actions secrets. If a password was shown in a screenshot or shared elsewhere, replace it in Hostinger before using the account and save the new value as the GitHub secret.

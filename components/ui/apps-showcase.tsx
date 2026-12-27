@@ -19,6 +19,7 @@ type AppShowcaseItem = ReturnType<typeof getCopy>["appsPage"]["apps"][number] & 
   primaryLabel?: string;
   availabilityLabel?: string;
   webUrl?: string;
+  releaseNote?: string;
 };
 
 const MASCOTTE_APPS: Record<string, string> = {
@@ -171,6 +172,15 @@ export function AppsShowcase({ locale = "nl" }: { locale?: Locale }) {
 
                       <div className="flex flex-col sm:flex-row w-full sm:w-auto gap-3">
                         {/* App Store */}
+                        {app.releaseNote ? (
+                          <span
+                            aria-disabled="true"
+                            className="inline-flex h-12 cursor-not-allowed items-center justify-center rounded-full bg-neutral-200 px-6 text-sm font-semibold text-neutral-500"
+                          >
+                            <FaApple className="mr-2.5 h-4 w-4 shrink-0" />
+                            {content.buttons.appStore}
+                          </span>
+                        ) : (
                         <a
                           href={primaryHref}
                           target={isExternalPrimary ? "_blank" : undefined}
@@ -184,6 +194,7 @@ export function AppsShowcase({ locale = "nl" }: { locale?: Locale }) {
                           )}
                           {primaryLabel}
                         </a>
+                        )}
 
                         {/* Detail */}
                         <a

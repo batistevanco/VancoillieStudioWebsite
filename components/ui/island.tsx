@@ -12,6 +12,7 @@ const EMAIL = "info@vancoli.be";
 
 /** Naam per pagina, voor pagina's zonder eigen data-island-secties. */
 const PAGE_LABELS: Record<string, string> = {
+  "/geldinzicht": "GeldInZicht",
   "/": "Studio",
   "/websites": "Websites",
   "/apps": "Apps",

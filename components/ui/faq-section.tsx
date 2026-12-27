@@ -37,7 +37,7 @@ const FAQS = [
   {
     question: "Maken jullie ook apps?",
     answer:
-      "Naast websites bouwen we een groeiende collectie eigen apps: Geldinzicht, AbboBuddy, Brainox, InMandje, Vancoillie News, Taakflow, StockBuddy en meer. Dat zijn producten die we zelf ontwikkelen, geen dienst voor klanten.",
+      "Naast websites bouwen we een groeiende collectie eigen apps: GeldInZicht, AbboBuddy, Brainox, InMandje, Vancoillie News, Taakflow, StockBuddy en meer. Dat zijn producten die we zelf ontwikkelen, geen dienst voor klanten.",
   },
   {
     question: "Hoe neem ik contact op?",

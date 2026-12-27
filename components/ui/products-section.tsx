@@ -1,7 +1,15 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const PRODUCTS = [
+const PRODUCTS: { name: string; tagline: string; description: string; image: string; href: string; note?: string }[] = [
+  {
+    name: "GeldInZicht",
+    tagline: "Weet wat je vandaag nog kunt uitgeven.",
+    description: "Eén bedrag per dag, met je vaste kosten er al af. Voor iPhone en Android.",
+    image: "/afbeeldingen/geldinzicht/kaart.webp",
+    href: "/geldinzicht",
+    note: "New version coming in 2027",
+  },
   {
     name: "Brainox",
     tagline: "Denk het. Brainox doet de rest.",
@@ -60,6 +68,11 @@ export function ProductsSection() {
                 {product.tagline}
               </h3>
               <p className="mt-3 text-ink-soft">{product.description}</p>
+              {product.note ? (
+                <p lang="en" className="mt-4 inline-flex rounded-full bg-[#ffd257] px-3.5 py-1.5 text-sm font-semibold text-[#12132e]">
+                  {product.note}
+                </p>
+              ) : null}
             </div>
             <div className="relative mt-auto aspect-[4/3] overflow-hidden">
               <Image

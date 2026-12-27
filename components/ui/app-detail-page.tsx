@@ -42,6 +42,7 @@ const uiCopy = {
     alwaysOn: "Altijd aan",
     availableOn: "App Store",
     usageStat: "Dagelijks gebruik",
+    todayLeft: "Vandaag nog uit te geven",
   },
   en: {
     back: "Back to apps",
@@ -56,6 +57,7 @@ const uiCopy = {
     alwaysOn: "Always on",
     availableOn: "App Store",
     usageStat: "Daily usage",
+    todayLeft: "Left to spend today",
   },
 } as const;
 
@@ -95,6 +97,10 @@ export function AppDetailPage({
   const playStoreLink = (app as { playStoreUrl?: string }).playStoreUrl;
   const hasStores = appStoreLink !== undefined || playStoreLink !== undefined;
   const appStoreUrl = appStoreLink || null;
+  // Set while downloads are off, e.g. "New version coming in 2027".
+  const releaseNote = (app as { releaseNote?: string }).releaseNote ?? null;
+  const film = (app as { film?: { title: string; description: string; src: string; poster: string } }).film ?? null;
+  const posters = (app as { posters?: { title: string; images: readonly string[] } }).posters ?? null;
   const webUrl = (app as { webUrl?: string }).webUrl ?? null;
   const availabilityLabel =
     (app as { availabilityLabel?: string }).availabilityLabel ??
@@ -110,16 +116,22 @@ export function AppDetailPage({
         <CardDescription>{app.spec.integrationDescription}</CardDescription>
       </CardHeader>
       <CardFooter className="mt-auto flex items-center justify-between p-5 pt-0 md:p-6 md:pt-0">
+        {releaseNote ? (
+          <span className="text-sm font-semibold text-brand">{releaseNote}</span>
+        ) : (
         <Button variant="outline" size="sm" asChild>
           <a href={appStoreUrl ?? "#"} target={appStoreUrl ? "_blank" : undefined} rel={appStoreUrl ? "noreferrer" : undefined}>
             <LayoutPanelTop className="mr-2 h-4 w-4" />
             {t.availableOn}
           </a>
         </Button>
+        )}
+        {releaseNote ? null : (
         <div className="flex items-center gap-3">
           <span className="text-xs font-medium text-muted-foreground">{t.alwaysOn}</span>
           <Switch checked aria-label={t.alwaysOn} />
         </div>
+        )}
       </CardFooter>
     </Card>
   );
@@ -152,7 +164,7 @@ export function AppDetailPage({
         }}
       />
       <CardContent className="relative z-10 flex h-full flex-col items-center justify-center p-5 text-center md:p-6">
-        <CardDescription className="mb-3">{t.usageStat}</CardDescription>
+        <CardDescription className="mb-3">{releaseNote ? t.todayLeft : t.usageStat}</CardDescription>
         <span className="text-5xl font-bold tracking-tight text-foreground/90 md:text-6xl">
           {app.spec.statisticValue}
         </span>
@@ -259,7 +271,7 @@ export function AppDetailPage({
                       />
                     </div>
                   ) : null}
-                  <Badge variant="outline" className="border-neutral-100 bg-white text-blue-900 shadow-sm font-semibold">
+                  <Badge variant="outline" className={releaseNote ? "border-transparent bg-[#ffd257] px-4 py-1.5 text-base font-semibold text-[#12132e]" : "border-neutral-100 bg-white text-blue-900 shadow-sm font-semibold"}>
                     {availabilityLabel}
                   </Badge>
                 </motion.div>
@@ -399,6 +411,46 @@ export function AppDetailPage({
             </div>
           </div>
         </section>
+
+        {film ? (
+          <section className="w-full bg-white py-12 md:py-16">
+            <div className="mx-auto max-w-[1440px] px-3 md:px-4">
+              <h2>{film.title}</h2>
+              <p className="mt-4 max-w-2xl text-base leading-7 text-muted-foreground md:text-[1.05rem]">{film.description}</p>
+              <video
+                controls
+                playsInline
+                preload="none"
+                poster={film.poster}
+                aria-label={`${app.name}: ${film.title}`}
+                className="mt-8 aspect-video w-full rounded-[24px] bg-[#1f2bc4]"
+              >
+                <source src={film.src} type="video/mp4" />
+              </video>
+            </div>
+          </section>
+        ) : null}
+
+        {posters ? (
+          <section className="w-full bg-[var(--paper)] py-12 md:py-16">
+            <div className="mx-auto max-w-[1440px] px-3 md:px-4">
+              <h2>{posters.title}</h2>
+              <ul className="scrollbar-hide mt-8 flex snap-x gap-4 overflow-x-auto pb-4">
+                {posters.images.map((src, i) => (
+                  <li key={src} className="shrink-0 snap-start">
+                    <Image
+                      src={src}
+                      alt={`${app.name}, ${posters.title} ${i + 1}`}
+                      width={800}
+                      height={1738}
+                      className="h-auto w-[min(66vw,19rem)] rounded-[20px]"
+                    />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        ) : null}
 
         {/* CTA */}
         {hasStores ? (

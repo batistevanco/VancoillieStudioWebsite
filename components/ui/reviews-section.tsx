@@ -4,9 +4,9 @@ import { Star } from "lucide-react";
 
 const REVIEWS = [
   {
-    text: "Eindelijk weet ik waar mijn geld naartoe gaat. Geldinzicht geeft me in één oogopslag een overzicht van al mijn uitgaven — clean, snel en zonder gedoe.",
+    text: "Eindelijk weet ik waar mijn geld naartoe gaat. GeldInZicht geeft me in één oogopslag een overzicht van al mijn uitgaven — clean, snel en zonder gedoe.",
     author: "App Store Review",
-    app: "Geldinzicht",
+    app: "GeldInZicht",
     stars: 5,
   },
   {
@@ -28,9 +28,9 @@ const REVIEWS = [
     stars: 5,
   },
   {
-    text: "Geldinzicht heeft mijn relatie met geld veranderd. Ik open het elke ochtend. De UI is zo clean dat het bijna plezierig is om je budget bij te houden.",
+    text: "GeldInZicht heeft mijn relatie met geld veranderd. Ik open het elke ochtend. De UI is zo clean dat het bijna plezierig is om je budget bij te houden.",
     author: "App Store Review",
-    app: "Geldinzicht",
+    app: "GeldInZicht",
     stars: 5,
   },
   {

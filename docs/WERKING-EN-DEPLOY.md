@@ -2,11 +2,9 @@
 
 Laatst nagekeken op 30 december 2026. Deze repo is openbaar: accountnamen, serveradressen en paden staan hier bewust niet in.
 
-> **Deze site verwijst sinds 30 december 2026 door naar https://vancoillielabs.be en de deploy staat uit.** Een push zet niets meer online. De uitleg hieronder beschrijft hoe het werkte en geldt weer als je de site terugzet.
+> **Gestopt op 30 december 2026.** De site en het subdomein `software.vancoli.be` zijn van de hosting verwijderd en de deploy staat uit: een push zet niets meer online. De opvolger is https://vancoillielabs.be. De uitleg hieronder beschrijft hoe het was.
 >
-> - **Doorverwijzing:** de `.htaccess` in de map van de site op de server. Die wijkt nu af van de versie in deze repo.
-> - **Terugzetten:** zet de workflow weer aan met `gh workflow enable deploy-static-site.yml` en start hem. De workflow zet dan alle bestanden opnieuw online, ook de `.htaccess` uit deze repo. Controleer dat laatste op de server.
-> - De bestanden van de oude site zijn op 30 december 2026 van de server gewist, op de `.htaccess` na. Verwijder die en het subdomein niet: dan stopt de doorverwijzing.
+> - **Terugzetten:** volg [Opnieuw opzetten bij een nieuwe host](#opnieuw-opzetten-bij-een-nieuwe-host) en zet de workflow eerst aan met `gh workflow enable deploy-static-site.yml`.
 
 ## Wat het is
 
@@ -102,6 +100,6 @@ De site linkt naar de App Store, Google Play en sociale media. Contact loopt via
 
 ## Bekende aandachtspunten
 
-- De namen Vancoillie Studio en Vancoli verdwijnen geleidelijk ten voordele van Vancoillie Labs (https://vancoillielabs.be; de naam is voorlopig). Deze site verwijst daar sinds 30 december 2026 naar door.
+- De namen Vancoillie Studio en Vancoli verdwijnen geleidelijk ten voordele van Vancoillie Labs (https://vancoillielabs.be; de naam is voorlopig). Deze site is daarom op 30 december 2026 gestopt.
 - `vancoilliestudio.be` bestaat niet meer. In `lib/i18n.ts` wijzen nog vier links naar `invoxa.vancoilliestudio.be`. Het nieuwe adres is https://invoxa.vancoillielabs.be.
 - `components/ui/websites-page.tsx` en `components/ui/website-examples.tsx` linken naar `vancoillie-ithulp.be`, dat niet antwoordt. De site van Vancoillie IT Hulp is https://vancoillieithulp.be.

@@ -5,8 +5,8 @@ Laatst nagekeken op 30 december 2026. Deze repo is openbaar: accountnamen, serve
 > **Deze site verwijst sinds 30 december 2026 door naar https://vancoillielabs.be en de deploy staat uit.** Een push zet niets meer online. De uitleg hieronder beschrijft hoe het werkte en geldt weer als je de site terugzet.
 >
 > - **Doorverwijzing:** de `.htaccess` in de map van de site op de server. Die wijkt nu af van de versie in deze repo.
-> - **Terugzetten:** zet de workflow weer aan met `gh workflow enable deploy-static-site.yml` en start hem. Controleer daarna of de `.htaccess` uit deze repo op de server staat; zet hem anders zelf terug.
-> - De bestanden van de oude site staan nog op de server.
+> - **Terugzetten:** zet de workflow weer aan met `gh workflow enable deploy-static-site.yml` en start hem. De workflow zet dan alle bestanden opnieuw online, ook de `.htaccess` uit deze repo. Controleer dat laatste op de server.
+> - De bestanden van de oude site zijn op 30 december 2026 van de server gewist, op de `.htaccess` na. Verwijder die en het subdomein niet: dan stopt de doorverwijzing.
 
 ## Wat het is
 
